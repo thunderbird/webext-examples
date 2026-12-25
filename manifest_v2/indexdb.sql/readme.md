@@ -1,4 +1,4 @@
-## Working with an IndexDB using the SQLiteWorker library
+## Working with an IndexedDB using the SQLiteWorker library
 
 A simple example to show how to use the [SQLiteWorker library](https://github.com/WebReflection/sqlite-worker).
 
@@ -25,9 +25,9 @@ console.log(await db.all`SELECT * FROM ${table}`);
 ```
 
 **Note:** The actual used database *is* an SQLite database stored as a raw SQLite
-database file buffer in an `sqlite` objectStore of an IndexDB. All DB operations
+database file buffer in an `sqlite` objectStore of an IndexedDB. All DB operations
 are handled in memory and the entire SQLite database file buffer is committed into
-the IndexDB.
+the IndexedDB.
 
 This example dumps the buffer after each interaction to the console. Technically
 it is possible to import an existing SQLite database file.

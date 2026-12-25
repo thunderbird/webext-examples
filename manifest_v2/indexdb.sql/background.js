@@ -1,6 +1,6 @@
 // This is a simple example how to use the SQLiteWorker library. The data stored
 // is the same as in the example presented on MDN (see link below), but the resulting
-// format of the actual IndexDB is not compatible: The IndexDB will contain the
+// format of the actual IndexedDB is not compatible: The IndexedDB will contain the
 // buffer of an actual SQLite database.
 // https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB#structuring_the_database
 

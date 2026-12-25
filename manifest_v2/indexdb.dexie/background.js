@@ -1,4 +1,4 @@
-// This is a simple example how to use the Dexie library to access an IndexDB. The
+// This is a simple example how to use the Dexie library to access an IndexedDB. The
 // used database is compatible to the database created in the following MDN example:
 // https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB#structuring_the_database
 
