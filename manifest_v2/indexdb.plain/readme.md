@@ -1,6 +1,6 @@
-## Working with an IndexDB
+## Working with an IndexedDB
 
-A simple example to show how to work with an IndexDB. For larger projects it might
+A simple example to show how to work with an IndexedDB. For larger projects it might
 be better to use established libraries instead:
  * https://github.com/dexie/
  * https://pouchdb.com/

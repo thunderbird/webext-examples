@@ -1,4 +1,4 @@
-// This is a simple example how to work with an IndexDB. It aims to show how things
+// This is a simple example how to work with an IndexedDB. It aims to show how things
 // work. For larger projects it might be better to use established libraries instead:
 // * https://github.com/dexie/
 // * https://pouchdb.com/
